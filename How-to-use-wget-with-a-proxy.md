@@ -12,11 +12,11 @@ http_proxy =  http://IP:port
 https_proxy =  http://IP:port
 ftp_proxy = http://IP:port
 ```
-
-4- you can download data then using following:
+Just make sure to replace http://IP:port with your actual proxy URL.
+4- you can download data then using following e.g:
 
 ```
 wget -e use_proxy=yes -e ftp_proxy=$proxy ftp://user:pass@usftp21.novogene.com:21/01.RawData/H1201358730/H1201358730_1.fq.gz
 ```
 
-Just make sure to replace http://IP:port with your actual proxy URL.
+
