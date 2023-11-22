@@ -8,7 +8,7 @@ To leave the session type tmux detach to reconnect tmux attach
 bsub -W 120:00 -n 1 -M 2000 -Is bash
 ```
 
-sending the upload as a job didn’t work for me..
+Note: sending the upload as a job didn’t work for me..
 
 2)	Login to your GEO account and get your username password 
 https://www.ncbi.nlm.nih.gov/geo/info/submissionftp.html
