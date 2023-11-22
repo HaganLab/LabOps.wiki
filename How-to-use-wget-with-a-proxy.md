@@ -13,6 +13,7 @@ https_proxy =  http://IP:port
 ftp_proxy = http://IP:port
 ```
 Just make sure to replace http://IP:port with your actual proxy URL.
+
 4- you can download data then using following e.g:
 
 ```
