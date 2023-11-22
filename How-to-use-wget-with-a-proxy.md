@@ -15,6 +15,8 @@ ftp_proxy = http://IP:port
 
 4- you can downlaod data then using follwoing:
 
-`wget -e use_proxy=yes -e ftp_proxy=$proxy ftp://user:pass@usftp21.novogene.com:21/01.RawData/H1201358730/H1201358730_1.fq.gz`
+```
+wget -e use_proxy=yes -e ftp_proxy=$proxy ftp://user:pass@usftp21.novogene.com:21/01.RawData/H1201358730/H1201358730_1.fq.gz
+```
 
 
