@@ -1,7 +1,7 @@
 
-1-Go to home on your server or computer using cd ~
+1- Go to home on your server or computer using `cd ~`
 
-2- Create a file using vim like `nano ~/.wgetrc`
+2- Create a file: `nano ~/.wgetrc`
 
 3- Paste your proxy URL inside the file using as below:
 
@@ -13,10 +13,10 @@ https_proxy =  http://IP:port
 ftp_proxy = http://IP:port
 ```
 
-4- you can downlaod data then using follwoing:
+4- you can download data then using following:
 
 ```
 wget -e use_proxy=yes -e ftp_proxy=$proxy ftp://user:pass@usftp21.novogene.com:21/01.RawData/H1201358730/H1201358730_1.fq.gz
 ```
 
-
+Just make sure to replace http://IP:port with your actual proxy URL.
