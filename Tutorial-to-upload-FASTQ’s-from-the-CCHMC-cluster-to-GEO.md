@@ -2,9 +2,11 @@
 1)	In the CCHMC cluster use the tmux to open a new session for 120 hours (5days) depending on file size and the initiate tmux
 To leave the session type tmux detach to reconnect tmux attach
 
-** alternatively, you can open a job for 5 days (120h) ** 
+```
+#** alternatively, you can open a job for 5 days (120h) ** 
 
 bsub -W 120:00 -n 1 -M 2000 -Is bash
+```
 
 sending the upload as a job didn’t work for me..
 
