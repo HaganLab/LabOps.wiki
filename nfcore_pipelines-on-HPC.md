@@ -52,5 +52,4 @@ nextflow run nf-core/fetchngs \
 Notes: 
 - replace password and username with your own. 
 - Both `nextflow run nf-core/fetchngs` or `nextflow run ./fetchngs \` would work. later being local copy. 
-- For work around this: `WARNING: Could not load nf-core/config profiles: https://raw.githubusercontent.com/nf-core/configs/master/nfcore_custom.config` I created a local copy of this file and provide as custom config file  because somehow  it was nota able to access the original nextflow
-" 
+- For work around this: `WARNING: Could not load nf-core/config profiles: https://raw.githubusercontent.com/nf-core/configs/master/nfcore_custom.config` I created a local copy of this file and provide as custom config file  because somehow  it was not able to access the original nextflow root folder based file.
