@@ -53,3 +53,10 @@ Notes:
 - replace password and username with your own. 
 - Both `nextflow run nf-core/fetchngs` or `nextflow run ./fetchngs \` would work. later being local copy. 
 - For work around this: `WARNING: Could not load nf-core/config profiles: https://raw.githubusercontent.com/nf-core/configs/master/nfcore_custom.config` I created a local copy of this file and provide as custom config file  because somehow  it was not able to access the original nextflow root folder based file.
+- I tried to set system vars on on local HPC environment as follows but had to incorporate them in shell batch file too.
+```
+unset http_proxy
+export http_proxy='http://sid1df:password@bmiproxyp.chmcres.cchmc.org:80'
+export https_proxy='http://sid1df:password@bmiproxyp.chmcres.cchmc.org:80'
+
+```
