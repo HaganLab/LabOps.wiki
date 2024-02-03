@@ -5,7 +5,7 @@
 - Cloned as `git clone https://github.com/nf-core/fetchngs.git`
 - renamed `mv fetchngs/ nfcore_fetchngs`
 
-## How to runFrom shell in HPC using toy data
+## How to run from shell in HPC using toy data
 
 ```
 mkdir toyrun
