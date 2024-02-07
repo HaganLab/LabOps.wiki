@@ -5,8 +5,8 @@ To set up SSH with your HPC so you don't have to use a password again, you'll ty
 - Generate an SSH Key Pair: On your local machine, use ssh-keygen to generate a new SSH key pair.
 
 - Command `ssh-keygen` should create  two files (It will ask you for the custom name string that you want to give both ):
-1- cchmc_hpc    
-2- cchmc_hpc.pub
+   - cchmc_hpc    
+   - cchmc_hpc.pub
 
 ## STEP2
 
@@ -40,6 +40,12 @@ Host cchmc_hpc
     ServerAliveCountMax 10
     ServerAliveInterval 40
     StrictHostKeyChecking no
+```
+
+## Step 4:  Authenticating to Your Server Using SSH Keys
+
+```
+ssh cchmc_hpc
 ```
 
 TLDR: You should keep your private key (cchmc_hpc) in your local .ssh directory (~/.ssh) and only copy the public key (cchmc_hpc.pub) to your HPC system's .ssh directory and add it to the authorized_keys file there.
