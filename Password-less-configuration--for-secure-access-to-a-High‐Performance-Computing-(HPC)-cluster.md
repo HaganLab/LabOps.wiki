@@ -56,4 +56,6 @@ To access the directory structure and edit files directly on your HPC system usi
 
 
 # Working VSCODE 
+<img width="973" alt="Screenshot 2024-02-07 at 5 46 33 PM" src="https://github.com/amnahsiddiqa/resource_guide/assets/28387956/b85e409f-c935-459d-a6d1-a380952a82d6">
+
 https://github.com/amnahsiddiqa/Docker_Singularity_HPC_Stuffs/issues/4#issue-2124021963
