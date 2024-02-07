@@ -56,10 +56,4 @@ To access the directory structure and edit files directly on your HPC system usi
 
 
 # Working VSCODE 
-
-Install Visual Studio Code: If you haven't already, download and install Visual Studio Code from the official website: Visual Studio Code.
-Install Remote - SSH Extension: Open Visual Studio Code and install the "Remote - SSH" extension. You can do this by clicking on the extensions icon on the sidebar (or press Ctrl+Shift+X), then search for "Remote - SSH" and install it.
-Configure SSH Hosts: In Visual Studio Code, open the command palette (press Ctrl+Shift+P or Cmd+Shift+P on macOS) and type "Remote-SSH: Connect to Host...". Select this option, then choose "Configure SSH Hosts..." and follow the prompts to add a new SSH host.
-Connect to HPC: After configuring the SSH host, you should see it listed in the "Remote - SSH" extension's dropdown menu. Click on the host you configured to connect to your HPC system. Visual Studio Code will open a new window connected to your HPC system.
-Access Files and Directories: Once connected, you'll be able to navigate the directory structure of your HPC system directly within Visual Studio Code's file explorer. You can open files, create new ones, and edit them as you would on your local machine.
-By following these steps, you'll be able to seamlessly work with files and directories on your HPC system using Visual Studio Code's SSH extension. Let me know if you encounter any issues or if you need further assistance!
+https://github.com/amnahsiddiqa/Docker_Singularity_HPC_Stuffs/issues/4#issue-2124021963
